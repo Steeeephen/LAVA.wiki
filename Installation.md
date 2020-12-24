@@ -7,7 +7,7 @@ Download directly from github and unzip
 
 [[/images/download.png|Like here]]
 
-Or Clone from the command line
+Or clone from the command line
 
 ```
 $ git clone https://github.com/Steeeephen/loltracker
