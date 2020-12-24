@@ -1,4 +1,7 @@
-* Download or clone loltracker directory
+
+***
+
+### 1. Download or clone loltracker directory
 
     Download directly from github and unzip
 
@@ -10,9 +13,9 @@ Or Clone from the command line
 $ git clone https://github.com/Steeeephen/loltracker
 ```
 
-* Install [python 3.6](https://www.python.org/downloads/) and pip
+### 2. Install [Python 3.6](https://www.python.org/downloads/) and pip
 
-* Navigate to folder with levelone.py in the command line
+### 3. Navigate to folder with levelone.py in the command line/terminal
 
 ```
 $ cd PATH/loltracker
@@ -20,7 +23,7 @@ $ cd PATH/loltracker
 
 Where PATH is the path to the folder containing the unzipped file (e.g. C:/Users/admin/Downloads/)
 
-* Install dependencies, these are the libraries required to run the program
+### 4. Install dependencies, these are the libraries required to run the program
 
 ```
 $ pip install -r requirements.txt
