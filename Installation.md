@@ -1,6 +1,6 @@
 * Download or clone loltracker directory
 
-Download directly from github and unzip
+    Download directly from github and unzip
 
 [[/images/download.png|Like here]]
 
