@@ -45,7 +45,7 @@ Similar to mid track, but for supports.
 ### Proximity Tracker:
 Tracks player proximity for supports and junglers throughout the game. Example shows a support's proximity to their adc
 <p align = "center">
-    <img src = "/images/proximity_sample.png" width = 1200>
+    <img src = "images/proximity_sample.png" width = 1200>
 </p> 
 
 All plots can be downloaded as a png by opening the html and clicking the corresponding button on each graph
