@@ -1,2 +1,2 @@
 * [Install](https://github.com/Steeeephen/loltracker/wiki/Installation)
-  * test2
+* [Usage](https://github.com/Steeeephen/loltracker/wiki/Installation)
