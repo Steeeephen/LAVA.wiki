@@ -5,7 +5,7 @@ Many Leagues are supported, but please do note that broadcasters often change th
 
 Otherwise, here are the leagues that have been measured out and are supported by the `-l <Code>` flag
 
-|<Code>|League	|
+|`<Code>`|League	|
 |---|---|
 | lec 		| LEC (Europe) |
 | eum 		| EU Masters (Europe) |
