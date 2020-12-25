@@ -4,7 +4,7 @@ Note that this will be updated quite significantly in the [2.0 Update](https://g
 
 ### Output Structure
 
-Assume collect mode has not been used, the output files are saved in the `output/<video name>/` directory with the following structure:
+Assuming collect mode has not been used, the output files are saved in the `output/<video name>/` directory with the following structure:
 
 [[images/directory_upper.png]]
 
