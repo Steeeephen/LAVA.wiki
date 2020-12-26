@@ -1,3 +1,5 @@
+[Kanban](https://github.com/Steeeephen/loltracker/projects/1)
+
 # To-do list
 
 * Track items (big job)
