@@ -18,10 +18,10 @@ $ git clone https://github.com/Steeeephen/loltracker
 ### 3. Navigate to folder with levelone.py in the command line/terminal
 
 ```
-$ cd PATH/loltracker
+$ cd <path_to_folder>/loltracker
 ```
 
-Where PATH is the path to the folder containing the unzipped file (e.g. C:/Users/admin/Downloads/)
+Where <path_to_folder> is the path to the folder containing the unzipped file (e.g. C:/Users/admin/Downloads/ or ~/Documents/python/loltracker)
 
 ### 4. Install dependencies, these are the libraries required to run the program
 
