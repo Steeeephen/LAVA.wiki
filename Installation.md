@@ -21,7 +21,7 @@ $ git clone https://github.com/Steeeephen/loltracker
 $ cd <path_to_folder>/loltracker
 ```
 
-Where <path_to_folder> is the path to the folder containing the unzipped file (e.g. C:/Users/admin/Downloads/ or ~/Documents/python/loltracker)
+Where <path_to_folder> is the path to the folder containing the unzipped file (e.g. C:/Users/ste/Downloads/ or ~/Documents/python/loltracker)
 
 ### 4. Install dependencies, these are the libraries required to run the program
 
