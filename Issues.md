@@ -1,6 +1,6 @@
 # Known Issues
 
-* HTTP Error 404 when using playlist: https://github.com/mps-youtube/pafy/issues/285 out of my hands unfortunately, will try and find a workaround
+* HTTP Error 404 when using playlist: https://github.com/mps-youtube/pafy/issues/285 out of my hands unfortunately, will try and find a workaround - FIXED IN 2.0.0
 
 * Vods with a lot of noise beforehand can slow down the program. Best input is a vod with only in-game footage, but avoiding pre-game highlights is ideal as the program may assume the game has started when it sees the highlight. There are some naive fixes to help this, but some videos may still cause issues - FIXED IN 2.0.0
 
