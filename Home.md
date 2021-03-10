@@ -1,5 +1,7 @@
 Welcome to the loltracker wiki!
 
+Note: Version 2 will be available by the end of March/Mid April. This will completely overhaul the system and all 1.x versions will no longer be supported
+
 ## What is loltracker?
 
 Loltracker is a masters thesis-turned-side project in League of Legends analytics. The idea behind the tool is to automate the collection of 'spatiotemporal data' (the locations of players over time). That is to say, it gathers the positions of all 10 players for every second of a video replay. 
