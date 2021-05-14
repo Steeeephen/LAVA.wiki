@@ -1,4 +1,4 @@
-Welcome to the loltracker wiki!
+Welcome to the LAVA wiki!
 
 Note: Version 2 will be available by the end of March/Mid April. This will completely overhaul the system and all 1.x versions will no longer be supported
 
