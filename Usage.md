@@ -1,6 +1,6 @@
 # Arguments
 
-Run from the command line with parser arguments:
+Run from the command line
 
 `$ python app.py`
 
