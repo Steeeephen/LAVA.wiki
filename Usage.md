@@ -2,32 +2,30 @@
 
 Run from the command line with parser arguments:
 
-|Argument|Type|Addition|Explanation
-|---|---|---|---|
-|-l|String|League|[Code](https://github.com/Steeeephen/loltracker/wiki/Leagues) corresponding to the league of the videos|
-|-n|Numeric|Videos to skip| Number of videos to skip in the playlist| 
-|-c|Boolean|Collect| Streamlined data collection. Doesn't print progress/show the tracking|
-|-p|String|Playlist| YouTube Playlist URL|
-|-u|String|URL| YouTube Video URL|
-|-v|Boolean|Video| Use local `input/` directory rather than Youtube URL|
+`$ python app.py`
 
+The web app should be available at `localhost:8080`
+
+From there, you should be greeted by the homepage with 3 sections
+
+## Data
+
+A list of all games where data has been gathered. This shows the contents of the `output/positions` folder
+
+## Graphs
+
+A list of all games with graphs saved on the machine. You can click each game to go in and see the graphs
+
+## Input Game
+
+This is how you run the tool on new videos
 
 The program can be used with either Youtube videos or local videos
 
-For local videos, add your videos to the `input/` folder and run the program with `python loltracker.py -v`. 
+For local videos, add your videos to the `input/` folder and use their filename instead of a Youtube URL
 
-For Youtube playlists, add your playlist url with `python loltracker.py -p <playlist_url>`
+If the Youtube URL is a playlist, tick that box
 
-# Examples
+If you want to draw graphs for the game, tick that box
 
-For example, to run the program on a locally saved list of LCS videos:
-
-`$ python loltracker.py -v -l lcs`
-
-Or the streamlined version:
-
-`$ python loltracker.py -v -c -l lcs`
-
-Or to run it on a YouTube playlist of LEC vods, skipping the first 2:
-
-`$ python loltracker.py -l lec -p https://www.youtube.com/playlist?list=PLTCk8PVh_Zwmfpm9bvFzV1UQfEoZDkD7s -n 2`
+If you want to show the progress of the game as it's tracked, tick that box
