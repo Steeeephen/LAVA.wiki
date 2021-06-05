@@ -1,51 +1,42 @@
 ## Output
 
-Note that this will be updated quite significantly in the [2.0 Update](https://github.com/Steeeephen/loltracker/wiki/2.0-Update-(Q1-2021))
+### Output Data Structure
 
-### Output Structure
+For every game, the raw data is saved in `output/positions.csv`
 
-Assuming collect mode has not been used, the output files are saved in the `output/<video name>/` directory with the following structure:
+The data has the following schema 
 
-[[images/directory_upper.png]]
-
-Within each team's folder is the following structure
-
-[[images/directory.png]]
-
-***
-### Raw data
-
-The raw data is saved as a csv named positions.csv. It is made up of the (x,y) coordinates of each champion for each recorded second in the game. So if you were to have 5 players in these positions:
-
-[[images/locations_example.png]]
-
-Their locations would be saved as 
-
-[[images/locations.png]]
-
-This is relative to the size of the map, so the dimensions in versions pre-2.0.0 are slightly off between leagues. Many broadcasts have different sizes for their minimap overlay, so the measurements are on a slightly different scale. 
+|Column|Data Type|Description|
+|--|--|--|
+|champ|string|Name of champion|
+|role|string|Role of player (top/jgl/mid/adc/sup)|
+|side|string|Side of team (blue/red)|
+|x|float|X position of player (range of 0-1)|
+|y|float|Y position of player (range of 0-1)|
+|second|numeric|In-game time|
+|video|string|video title/filename|
 
 ### Level One:
-An html for each champion on blue & red side, totalling 10. The file will contain interactive graphs of each player's in-game position until the 90 second mark. 
+Graphs of each player's in-game position until the 90 second mark. 
 
 [[images/levelone_example.png]]
 
-### Jungle Track:
-An html for each jungler. The html file has choropleth maps showing the jungler's positions from 0-8, 8-14 and 14-20 minutes.
+### Jungle Region Maps:
+Choropleth maps showing the jungler's positions from 0-8, 8-14 and 14-20 minutes.
+
 [[images/jungle_example.png]]
 
-### Mid Track:
-Similar to jungle track, but for midlaners. Focuses on different regions of the map
+### Mid Region Maps:
+Similar to jungle region maps, but for midlaners. Focuses on different regions of the map
+
 [[images/midlane_example.png]]
 
-### Support Track:
-Similar to mid track, but for supports.
+### Support Region Maps:
+Similar to the other two region maps, but for supports
+
 [[images/support_example.png]] 
 
-### Proximity Tracker:
-Tracks player proximity for supports and junglers throughout the game. Example shows a support's proximity to their adc
-<p align = "center">
-    <img src = "images/proximity_sample.png" width = 1200>
-</p> 
+### Proximity Map:
+Tracks player proximity throughout the game. Shows average positions and relational connections (The higher the proximity between players, the larger the connection, currently bugged)
 
-All plots can be downloaded as a png by opening the html and clicking the corresponding button on each graph
+All graphs are saved in `output/<filename/video title>`
