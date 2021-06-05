@@ -2,4 +2,3 @@
 * [Usage](https://github.com/Steeeephen/LAVA/wiki/Usage)
 * [Output](https://github.com/Steeeephen/LAVA/wiki/Output)
 * [Issues](https://github.com/Steeeephen/LAVA/wiki/Issues)
-* [To-do](https://github.com/Steeeephen/LAVA/wiki/to-do)
