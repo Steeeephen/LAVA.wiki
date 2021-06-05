@@ -18,7 +18,7 @@ $ git clone https://github.com/Steeeephen/LAVA
 ### 3. Navigate to folder in the command line/terminal
 
 ```
-$ cd <path_to_folder>/loltracker
+$ cd <path_to_folder>/LAVA
 ```
 
 Where <path_to_folder> is the path to the folder containing the unzipped file (e.g. C:/Users/ste/Downloads/ or ~/Documents/python/)
