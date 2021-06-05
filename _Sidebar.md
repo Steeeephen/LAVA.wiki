@@ -1,10 +1,5 @@
 * [Install](https://github.com/Steeeephen/LAVA/wiki/Installation)
 * [Usage](https://github.com/Steeeephen/LAVA/wiki/Usage)
 * [Output](https://github.com/Steeeephen/LAVA/wiki/Output)
-* Supported
-  * [Leagues](https://github.com/Steeeephen/LAVA/wiki/Leagues)
-  * [Champions](https://github.com/Steeeephen/LAVA/wiki/Champions)
-* [Articles](https://github.com/Steeeephen/LAVA/wiki/Articles)
 * [Issues](https://github.com/Steeeephen/LAVA/wiki/Issues)
-* [2.0 Update](https://github.com/Steeeephen/LAVA/wiki/2.0-Update-(Q1-2021))
 * [To-do](https://github.com/Steeeephen/LAVA/wiki/to-do)
