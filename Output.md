@@ -17,7 +17,7 @@ The data has the following schema
 |video|string|'game title' (video title/filename)|
 
 ### Level One:
-Graphs of each player's in-game position until the 90 second mark. 
+Graphs of each player's in-game position until the 90 second mark. Champ portraits are seemingly bugged
 
 [[images/levelone_example.svg]]
 
