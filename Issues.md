@@ -1,7 +1,5 @@
 # Known Issues
 
-* THE TIMER IS BUGGED. The method of tracking time was changed recently and that led to some issues as the in-game timer is difficult to accurately gather time from. I'll likely change it back to the old system until I can find a more robust method
-
 * Not all broadcasts can be tracked effectively, this will be fixed soon
 
 * Kayn can fail to be tracked in recent VoDs, this is a result of Riot deciding to throw visual clarity out the window and adding his skins to the minimap :)
