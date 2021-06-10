@@ -19,22 +19,22 @@ The data has the following schema
 ### Level One:
 Graphs of each player's in-game position until the 90 second mark. 
 
-[[images/levelone_example.png]]
+[[images/levelone_example.svg]]
 
 ### Jungle Region Maps:
 Choropleth maps showing the jungler's positions from 0-8, 8-14 and 14-20 minutes.
 
-[[images/jungle_example.png]]
+[[images/jungle_example.svg]]
 
 ### Mid Region Maps:
 Similar to jungle region maps, but for midlaners. Focuses on different regions of the map
 
-[[images/midlane_example.png]]
+[[images/midlane_example.svg]]
 
 ### Support Region Maps:
 Similar to the other two region maps, but for supports
 
-[[images/support_example.png]] 
+[[images/support_example.svg]] 
 
 ### Proximity Map:
 Tracks player proximity throughout the game. Shows average positions and relational connections (The higher the proximity between players, the larger the connection, currently bugged in that the lines come above the champions)
