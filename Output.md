@@ -39,6 +39,6 @@ Similar to the other two region maps, but for supports
 ### Proximity Map:
 Tracks player proximity throughout the game. Shows average positions and relational connections (The higher the proximity between players, the larger the connection, currently bugged in that the lines come above the champions)
 
-[[images/proximity_example.png]] 
+[[images/proximity_example.svg]] 
 
 All graphs are saved in `output/<filename/video title>`
