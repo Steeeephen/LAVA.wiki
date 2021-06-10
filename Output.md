@@ -14,7 +14,7 @@ The data has the following schema
 |x|float|X position of player (range of 0-1)|
 |y|float|Y position of player (range of 0-1)|
 |second|numeric|In-game time|
-|video|string|video title/filename|
+|video|string|'game title' (video title/filename)|
 
 ### Level One:
 Graphs of each player's in-game position until the 90 second mark. 
