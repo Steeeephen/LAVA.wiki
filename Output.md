@@ -2,7 +2,7 @@
 
 ### Output Data Structure
 
-For every game, the raw data is saved in `output/positions.csv`
+For every game, the raw data is saved in `output/positions/<game title>.csv`
 
 The data has the following schema 
 
@@ -41,4 +41,4 @@ Tracks player proximity throughout the game. Shows average positions and relatio
 
 [[images/proximity_example.svg]] 
 
-All graphs are saved in `output/<filename/video title>`
+All graphs are saved in `output/<game title>`
