@@ -2,4 +2,4 @@
 * [Usage](https://github.com/Steeeephen/LAVA/wiki/Usage)
 * [Output](https://github.com/Steeeephen/LAVA/wiki/Output)
 * [Issues](https://github.com/Steeeephen/LAVA/wiki/Issues)
-* [GPU Support](https://github.com/Steeeephen/LAVA/wiki/GPU-Support)
+* [GPU Support](https://github.com/Steeeephen/LAVA/wiki/GPU-Support:-Lightweight-mode)
